@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>LeetCode Helper Settings</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h2>
+      <img
+        src="icons/icon16.png"
+        width="16"
+        height="16"
+        style="vertical-align: middle"
+      />
+      Settings
+    </h2>
+    <label>
+      <input type="checkbox" id="enableChatbot" />
+      Enable Chatbot
+    </label>
+    <br />
+    <label for="hintLevel">Hint Level:</label>
+    <select id="hintLevel">
+      <option value="general">General</option>
+      <option value="highlevel">High-Level</option>
+      <option value="pseudocode">Pseudocode</option>
+    </select>
+    <br />
+    <label for="apiKey">OpenAI API Key:</label>
+    <input
+      type="password"
+      id="apiKey"
+      placeholder="sk-..."
+      style="
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+      "
+    />
+    <small
+      style="color: #666; font-size: 11px; display: block; margin-top: 2px"
+    >
+      Your API key is stored locally and never shared
+    </small>
+    <script src="popup.js"></script>
+  </body>
+</html>

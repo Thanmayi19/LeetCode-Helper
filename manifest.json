@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Helper",
+  "description": "AI-powered chatbot that gives hints for coding problems without revealing full solutions.",
+  "version": "1.0",
+  "permissions": ["storage", "scripting", "activeTab", "tabs"],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://www.codeforces.com/*",
+    "https://codeforces.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*", "https://codeforces.com/*"],
+      "js": ["content.js"],
+      "css": ["chatbot.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
